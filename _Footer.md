@@ -1,0 +1,1 @@
+VideoCleaner is free software under the [GNU GPL v3.0](https://github.com/drzaphod85/VideoCleaner/blob/main/LICENSE) · Found a mistake in the wiki? [Open an issue](https://github.com/drzaphod85/VideoCleaner/issues).
